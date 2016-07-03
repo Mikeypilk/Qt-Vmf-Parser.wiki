@@ -10,16 +10,13 @@ Target:
 Creating the model to hold the solids then I will create a openGL view to manipulate them
 
 # Manipulating 3D Shapes
-
 * [x] Instantiate a valid plane
 * [x] Instantiate a valid brush
 * [x] Calculate bounding box for the brush for multiple axis configurations
-
-* [ ] Translate any block with given bounding box to origin in 2D space
-
+* [X] Translate any block with given bounding box to origin in 2D space
 * [x] Transform using the bounding box for the brush for multiple axis configurations
+* [X] Scale the vertices 
+* [X] Rotate the vertices 
+* [X] Translate the vertices
 * [ ] Transform individual vertexes from a given coordinate on multiple axis configurations
 
-* [ ] Scale the vertices 
-* [ ] Rotate the vertices 
-* [ ] Translate the vertices
