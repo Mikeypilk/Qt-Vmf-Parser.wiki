@@ -13,6 +13,8 @@ Creating the model to hold the solids then I will create a openGL view to manipu
 * [x] Instantiate a valid plane
 * [x] Instantiate a valid brush
 * [x] Calculate bounding box for the brush for multiple axis configurations
+
+# Using matrices you can kill alot of birds with one stone...
 * [x] Transform using the bounding box for the brush for multiple axis configurations
 * [ ] Transform individual vertexes from a given coordinate on multiple axis configurations
 * [ ] Scale the vertices that aren't part of the bounding box i.e when the brush is not a cube
