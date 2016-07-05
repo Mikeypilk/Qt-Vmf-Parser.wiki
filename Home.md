@@ -18,5 +18,5 @@ Creating the model to hold the solids then I will create a openGL view to manipu
 * [X] Translate the vertices
 * [X] Translate any block with given bounding box to origin in 2D space
 * [x] Transform using the bounding box for the brush for multiple axis configurations
-* [ ] Transform individual vertexes from a given coordinate on multiple axis configurations
+* [x] Transform individual/stacks of vertexes from a given coordinate on multiple axis configurations
 
