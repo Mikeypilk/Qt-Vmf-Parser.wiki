@@ -8,6 +8,8 @@
 * [X] Translate any block with given bounding box to origin in 2D space
 * [x] Transform using the bounding box for the brush for multiple axis configurations
 * [x] Transform individual/stacks of vertexes from a given coordinate on multiple axis configurations
+* [ ] Write some more tests/improve some of the old tests
 
 # Drawing Polygons in OpenGL using planes
-* [ ] Understand concepts
+* [X] Understand concepts
+* [ ] Write tests for current plane->polygon algorithm
