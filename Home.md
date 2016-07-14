@@ -1,15 +1,4 @@
-# Task
-I want to model this on the .vmf (valve map format file) 
-https://developer.valvesoftware.com/wiki/VMF
-
-Each 3D "brush" should be in the following structure
-
-`"plane" "(0 0 0) (0 0 0) (0 0 0)"`
-
-Target:
-Creating the model to hold the solids then I will create a openGL view to manipulate them
-
-# Manipulating 3D Shapes
+# Manipulating 3D Vertexes
 * [x] Instantiate a valid plane
 * [x] Instantiate a valid brush
 * [x] Calculate bounding box for the brush for multiple axis configurations
@@ -20,3 +9,5 @@ Creating the model to hold the solids then I will create a openGL view to manipu
 * [x] Transform using the bounding box for the brush for multiple axis configurations
 * [x] Transform individual/stacks of vertexes from a given coordinate on multiple axis configurations
 
+# Drawing Polygons in OpenGL using planes
+* [ ] Understand concepts
