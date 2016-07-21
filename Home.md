@@ -11,5 +11,11 @@
 * [ ] Write some more tests/improve some of the old tests
 
 # Drawing Polygons in OpenGL using planes
-* [X] Understand concepts
+* [X] Draw Rectangular brushes
+* [ ] Draw brushes with more than 6 sides (not tested)
 * [ ] Write tests for current plane->polygon algorithm
+
+# Model
+* [ ] Item model to store all of the brushes
+* [ ] Read .vmfs (this will be useful for testing)
+* [ ] Model returns polygon data for brush
