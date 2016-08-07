@@ -12,10 +12,10 @@
 
 # Drawing Polygons in OpenGL using planes
 * [X] Draw Rectangular brushes
-* [ ] Draw brushes with more than 6 sides (not tested)
-* [ ] Write tests for current plane->polygon algorithm
+* [X] Draw brushes with more than 6 sides (not tested)
+* [X] Write tests for current plane->polygon algorithm
 
 # Model
-* [ ] Item model to store all of the brushes
+* [X] Item model to store all of the brushes
 * [ ] Read .vmfs (this will be useful for testing)
-* [ ] Model returns polygon data for brush
+* [X] Model returns polygon data for brush
