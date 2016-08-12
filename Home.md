@@ -17,5 +17,5 @@
 
 # Model
 * [X] Item model to store all of the brushes
-* [ ] Read .vmfs (this will be useful for testing)
+* [X] Read brushes from .vmfs (this will be useful for testing)
 * [X] Model returns polygon data for brush
